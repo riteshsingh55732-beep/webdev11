@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #9cacc5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        form {
+            background: white;
+            padding: 20px 50px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            width: 100%;
+        }
+
+        h2 {
+            text-align: center;
+            color: black;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin: 8px 0;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid black;
+            border-radius: 6px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+            margin-right: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #3033dd;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+
+<body>
+
+    <form>
+        <h2>Student Registration Form</h2>
+
+        <label>First Name</label>
+        <input type="text" name="fname" placeholder="enter first name" required>
+
+        <label>Last Name</label>
+        <input type="text" name="lname" placeholder="enter last name" required>
+
+        <label>Date of Birth</label>
+        <input type="date" id="dob" name="dob" required>
+
+        <label>Gender</label>
+        <input type="radio" id="male" name="gender" value="Male" required> Male
+        <input type="radio" id="female" name="gender" value="Female" required> Female
+        <input type="radio" id="other" name="gender" value="Other" required> Other
+
+        <label>Email</label>
+        <input type="email" name="email" placeholder="enter email" required>
+
+        <label>Phone Number</label>
+        <input type="number" name="phoneno." placeholder="enter phone number" required>
+
+        <label>Address</label>
+        <textarea name="address" placeholder="enter address" required></textarea>
+
+        <label>Course</label>
+        <select name="course" required>
+            <option value="">Select Course</option>
+            <option value="bca">BCA</option>
+            <option value="bsc">Btech</option>
+            <option value="bcom">B.Com</option>
+            <option value="ba">BA</option>
+            <option value="other">Other</option>
+        </select>
+        <br><br>
+        If your course is not mentioned above.<input type="text" placeholder="enter course">
+
+        <label>
+            <input type="checkbox" name="agree" required> I agree to the terms and conditions
+        </label>
+
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+
+</html>
